@@ -15,7 +15,7 @@ import random
 # ------------------------------
 # Page configuration
 st.set_page_config(page_title="DTNPL OM Heavy Dashboard", layout="wide")
-st.title("🥛 Dairy Tales Namdhari Pvt Ltd – By Working Group A1")
+st.title(" Dairy Tales Namdhari Pvt Ltd – By Working Group A1")
 st.markdown("**Developed by Arpit Sharma 24U10.**")
 
 # Initialize session state for persistent data
@@ -45,19 +45,19 @@ if 'df_spc' not in st.session_state:
 # Sidebar navigation
 st.sidebar.title("Navigation")
 modules = [
-    "🏠 Home / Overview",
-    "📊 Capacity & Utilisation",
-    "⏱️ Scheduling (Johnson)",
-    "📅 CPM Project",
-    "📈 SPC Dashboard",
-    "🏭 Lean Waste Detector",
-    "🔄 Process Comparison",
-    "📍 Value Chain Analyzer",
-    "⚖️ Scenario Simulator",
-    "📦 Inventory Management",
-    "📉 Demand Forecasting",
-    "📊 Benchmarking",
-    "📊 Infographics Generator"
+    "Home / Overview",
+    "Capacity & Utilisation",
+    "Scheduling (Johnson)",
+    "CPM Project",
+    "SPC Dashboard",
+    "Lean Waste Detector",
+    "Process Comparison",
+    "Value Chain Analyzer",
+    "Scenario Simulator",
+    "Inventory Management",
+    "Demand Forecasting",
+    "Benchmarking",
+    "Infographics Generator"
 ]
 choice = st.sidebar.radio("Go to", modules)
 
